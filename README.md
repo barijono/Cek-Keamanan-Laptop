@@ -30,6 +30,10 @@ powershell -ExecutionPolicy Bypass -File .\PelindungLaptop.ps1 pasang
 powershell -ExecutionPolicy Bypass -File .\PelindungLaptop.ps1 status
 ```
 
+## Pratinjau dashboard web
+
+Buka `web/index.html` di browser untuk melihat pratinjau dashboard Pelindung Laptop. Navigasi, filter aktivitas, pilihan mode, kontrol proteksi, dan alur pemindaian di halaman tersebut adalah simulasi antarmuka; dashboard belum terhubung ke perangkat, log, atau proses PowerShell.
+
 **Kebutuhan:** Windows 10/11, Windows PowerShell 5.1 atau PowerShell 7, hak Administrator untuk `perkuat`, `pasang`, dan tindakan respons. Microsoft Defender disarankan sebagai antivirus utama; bila ada AV pihak ketiga, pengaturan Defender dilewati dan sensor Pelindung Laptop tetap berjalan.
 
 ## Mode proteksi

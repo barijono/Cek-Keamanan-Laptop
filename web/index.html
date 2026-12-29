@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101a22">
+    <meta name="description" content="Dashboard keamanan perangkat Pelindung Laptop.">
+    <title>Pelindung Laptop — Keamanan perangkat</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="Pelindung Laptop, beranda" data-page-link="dashboard">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><path d="M20 3.5 34 9v9.7c0 8.2-5.7 14.8-14 18-8.3-3.2-14-9.8-14-18V9l14-5.5Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m13.3 20.3 4.4 4.3 9-9.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand-copy"><strong>Pelindung</strong><small>KEAMANAN LAPTOP</small></span>
+        </a>
+
+        <div class="nav-caption">RUANG KERJA</div>
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <button class="nav-link active" data-page="dashboard">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
+            <span>Ringkasan</span>
+          </button>
+          <button class="nav-link" data-page="scan">
+            <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5M8 10.8h5.6M10.8 8v5.6"/></svg>
+            <span>Pemindaian</span>
+          </button>
+          <button class="nav-link" data-page="protection">
+            <svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Proteksi</span>
+            <span class="nav-pill">AKTIF</span>
+          </button>
+          <button class="nav-link" data-page="activity">
+            <svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16"/><path d="m7 15 3-4 3 2 5-7"/></svg>
+            <span>Aktivitas</span>
+          </button>
+        </nav>
+
+        <div class="nav-caption settings-caption">PREFERENSI</div>
+        <nav class="main-nav" aria-label="Preferensi">
+          <button class="nav-link" data-page="settings">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.7Z" transform="translate(-1 -1) scale(1.08)"/></svg>
+            <span>Pengaturan</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-help">
+            <span class="help-icon">?</span>
+            <div><strong>Butuh bantuan?</strong><small>Pelajari cara menjaga laptop</small></div>
+            <span class="help-arrow">↗</span>
+          </div>
+          <div class="profile">
+            <div class="avatar">BK</div>
+            <div class="profile-copy"><strong>Pengguna laptop</strong><small>Perangkat pribadi</small></div>
+            <button class="more-button" aria-label="Menu profil">···</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Buka navigasi"><span></span><span></span><span></span></button>
+          <div class="breadcrumb"><span>Keamanan perangkat</span><span class="crumb-separator">/</span><strong id="currentSection">Ringkasan</strong></div>
+          <div class="topbar-actions">
+            <span class="demo-label"><span></span> DATA DEMO</span>
+            <button class="icon-button notification-button" aria-label="Notifikasi">
+              <svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><i></i>
+            </button>
+            <div class="topbar-divider"></div>
+            <div class="device-chip"><span class="device-dot"></span><span><strong>Laptop ini</strong><small>Windows 11</small></span><svg class="chevron" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg></div>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="page active" id="page-dashboard">
+            <div class="welcome-row">
+              <div>
+                <div class="eyebrow"><span class="eyebrow-line"></span> SELASA, 29 DESEMBER 2026</div>
+                <h1>Selamat datang kembali<span class="heading-dot">.</span></h1>
+                <p class="page-subtitle">Berikut kondisi keamanan laptop Anda saat ini.</p>
+              </div>
+              <button class="button button-primary" data-action="scan">
+                <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5M8 10.8h5.6M10.8 8v5.6"/></svg>
+                Pindai sekarang
+              </button>
+            </div>
+
+            <div class="overview-grid">
+              <article class="card security-card">
+                <div class="card-topline"><span class="section-label">STATUS KEAMANAN</span><span class="status-tag"><i></i> TERLINDUNGI</span></div>
+                <div class="security-content">
+                  <div class="score-wrap">
+                    <svg class="score-ring" viewBox="0 0 160 160" aria-label="Skor keamanan 92 dari 100">
+                      <circle class="score-track" cx="80" cy="80" r="68"/>
+                      <circle class="score-progress" cx="80" cy="80" r="68"/>
+                    </svg>
+                    <div class="score-value"><strong>92</strong><span>/ 100</span></div>
+                  </div>
+                  <div class="security-copy">
+                    <h2>Semua terlihat aman</h2>
+                    <p>Perlindungan berjalan dan belum ada ancaman aktif yang terdeteksi.</p>
+                    <div class="last-scan"><span class="check-small">✓</span> Pemindaian terakhir <strong>Hari ini, 09.42</strong></div>
+                  </div>
+                </div>
+                <div class="security-footer"><span>Skor keamanan</span><span class="score-note"><span class="trend-up">↗</span> +4 poin minggu ini</span></div>
+              </article>
+
+              <article class="card device-card">
+                <div class="device-card-top"><span class="section-label">PERANGKAT ANDA</span><button class="dots-button" aria-label="Opsi perangkat">···</button></div>
+                <div class="laptop-art" aria-hidden="true">
+                  <div class="laptop-screen"><div class="screen-glow"></div><div class="screen-shield"><svg viewBox="0 0 40 40"><path d="M20 4 32 9v8c0 7-4.8 12.6-12 15-7.2-2.4-12-8-12-15V9l12-5Z"/><path d="m14.5 19 3.5 3.5 7.5-8"/></svg></div><div class="screen-dash"></div></div>
+                  <div class="laptop-base"></div>
+                </div>
+                <div class="device-info"><div><h2>DESKTOP-BK91</h2><p>Windows 11 Pro <span>·</span> Versi 24H2</p></div><span class="device-health"><i></i> Sehat</span></div>
+                <div class="device-meta"><span><span class="meta-icon">◈</span> Terakhir aktif</span><strong>Baru saja</strong></div>
+              </article>
+            </div>
+
+            <div class="section-heading">
+              <div><h2>Gambaran perlindungan</h2><p>Komponen keamanan yang menjaga perangkat Anda.</p></div>
+              <button class="text-button" data-page-link="protection">Lihat semua <span>→</span></button>
+            </div>
+            <div class="protection-grid">
+              <article class="card protection-card">
+                <div class="protection-icon icon-green"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+                <div class="protection-details"><div class="protection-title"><h3>Proteksi real-time</h3><span class="mini-status">AKTIF</span></div><p>Memantau aktivitas mencurigakan</p></div>
+                <span class="protection-chevron">›</span>
+              </article>
+              <article class="card protection-card">
+                <div class="protection-icon icon-blue"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z"/><path d="M8 21h8m-4-4v4M8 9h8m-8 4h5"/></svg></div>
+                <div class="protection-details"><div class="protection-title"><h3>Microsoft Defender</h3><span class="mini-status">AKTIF</span></div><p>Antivirus &amp; perlindungan ancaman</p></div>
+                <span class="protection-chevron">›</span>
+              </article>
+              <article class="card protection-card">
+                <div class="protection-icon icon-purple"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="M12 8v4m0 4h.01"/></svg></div>
+                <div class="protection-details"><div class="protection-title"><h3>Anti-ransomware</h3><span class="mini-status">AKTIF</span></div><p>Folder penting tetap terlindungi</p></div>
+                <span class="protection-chevron">›</span>
+              </article>
+            </div>
+
+            <div class="section-heading activity-heading">
+              <div><h2>Aktivitas terbaru</h2><p>Ringkasan aktivitas keamanan di perangkat Anda.</p></div>
+              <button class="text-button" data-page-link="activity">Lihat aktivitas <span>→</span></button>
+            </div>
+            <div class="card activity-card">
+              <div class="activity-row">
+                <div class="activity-icon activity-ok"><svg viewBox="0 0 24 24"><path d="m6 12 4 4 8-8"/></svg></div>
+                <div class="activity-main"><strong>Pemindaian cepat selesai</strong><span>Tidak ada ancaman ditemukan</span></div>
+                <span class="activity-kind">PEMINDAIAN</span><time>09.42</time><span class="row-arrow">›</span>
+              </div>
+              <div class="activity-row">
+                <div class="activity-icon activity-blue"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+                <div class="activity-main"><strong>Proteksi real-time diperbarui</strong><span>Semua sensor berfungsi normal</span></div>
+                <span class="activity-kind">PROTEKSI</span><time>08.15</time><span class="row-arrow">›</span>
+              </div>
+              <div class="activity-row">
+                <div class="activity-icon activity-amber"><svg viewBox="0 0 24 24"><path d="M12 3 21 19H3L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg></div>
+                <div class="activity-main"><strong>Pembaruan keamanan tersedia</strong><span>Definisi ancaman diperbarui otomatis</span></div>
+                <span class="activity-kind">PEMBARUAN</span><time>Kemarin</time><span class="row-arrow">›</span>
+              </div>
+            </div>
+            <p class="disclaimer"><span>ⓘ</span> Ini adalah pratinjau antarmuka dengan data demonstrasi. Status perangkat nyata belum terhubung.</p>
+          </section>
+
+          <section class="page" id="page-scan">
+            <div class="page-title-block"><div class="eyebrow"><span class="eyebrow-line"></span> PEMINDAIAN PERANGKAT</div><h1>Pemindaian<span class="heading-dot">.</span></h1><p class="page-subtitle">Periksa file, aplikasi, dan aktivitas yang berpotensi membahayakan.</p></div>
+            <div class="card scan-feature">
+              <div class="scan-feature-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5M8 10.8h5.6M10.8 8v5.6"/></svg></div>
+              <div class="scan-feature-copy"><span class="section-label">PEMINDAIAN CEPAT</span><h2>Pastikan laptop Anda aman</h2><p>Periksa area umum yang sering menjadi target ancaman.</p><div class="scan-includes"><span>✓ Proses berjalan</span><span>✓ File unduhan</span><span>✓ Item startup</span></div></div>
+              <button class="button button-primary" data-action="scan"><svg viewBox="0 0 24 24"><path d="M12 4v16m-8-8h16"/></svg>Mulai pemindaian</button>
+            </div>
+            <div class="section-heading"><div><h2>Jenis pemindaian</h2><p>Pilih cakupan pemeriksaan sesuai kebutuhan.</p></div></div>
+            <div class="scan-types">
+              <article class="card scan-type-card"><div class="scan-type-icon icon-blue"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z"/><path d="M8 21h8m-4-4v4"/></svg></div><h3>Pemindaian cepat</h3><p>Periksa proses aktif, lokasi umum, dan startup.</p><span class="scan-duration">◷ &nbsp;Sekitar 2–5 menit</span><button class="text-button" data-action="scan">Pindai cepat <span>→</span></button></article>
+              <article class="card scan-type-card"><div class="scan-type-icon icon-green"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div><h3>Pemindaian mendalam</h3><p>Periksa file, domain, dan indikator ancaman lebih luas.</p><span class="scan-duration">◷ &nbsp;Dapat memerlukan waktu lebih lama</span><button class="text-button" data-action="scan">Pindai mendalam <span>→</span></button></article>
+            </div>
+            <div class="card scan-history"><div><h2>Pemindaian terakhir</h2><p>Pemindaian cepat <span>·</span> Hari ini, 09.42</p></div><div class="scan-history-result"><span class="check-small">✓</span> Tidak ada ancaman</div></div>
+          </section>
+
+          <section class="page" id="page-protection">
+            <div class="page-title-block"><div class="eyebrow"><span class="eyebrow-line"></span> PUSAT PERLINDUNGAN</div><h1>Proteksi<span class="heading-dot">.</span></h1><p class="page-subtitle">Lapisan keamanan yang membantu menjaga laptop Anda tetap aman.</p></div>
+            <div class="card protection-banner"><div class="banner-shield"><svg viewBox="0 0 40 40"><path d="M20 4 33 9v9c0 7.5-5.2 13.5-13 16-7.8-2.5-13-8.5-13-16V9l13-5Z"/><path d="m14 19 4 4 8-9"/></svg></div><div><span class="status-tag"><i></i> PERLINDUNGAN AKTIF</span><h2>Lapisan keamanan Anda bekerja</h2><p>Pastikan proteksi tetap aktif untuk membantu mendeteksi ancaman lebih awal.</p></div><span class="banner-count">3<span>komponen aktif</span></span></div>
+            <div class="section-heading"><div><h2>Komponen keamanan</h2><p>Status perlindungan pada perangkat.</p></div></div>
+            <div class="card settings-list">
+              <div class="settings-row"><div class="protection-icon icon-green"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="setting-text"><strong>Proteksi real-time</strong><span>Pantau proses, file, unduhan, dan aktivitas jaringan.</span></div><span class="setting-state"><i></i> Aktif</span><label class="toggle"><input type="checkbox" checked aria-label="Proteksi real-time"><span></span></label></div>
+              <div class="settings-row"><div class="protection-icon icon-blue"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z"/><path d="M8 21h8m-4-4v4M8 9h8m-8 4h5"/></svg></div><div class="setting-text"><strong>Microsoft Defender</strong><span>Gunakan antivirus bawaan Windows untuk memeriksa file.</span></div><span class="setting-state"><i></i> Aktif</span><label class="toggle"><input type="checkbox" checked aria-label="Microsoft Defender"><span></span></label></div>
+              <div class="settings-row"><div class="protection-icon icon-purple"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="M12 8v4m0 4h.01"/></svg></div><div class="setting-text"><strong>Perlindungan ransomware</strong><span>Deteksi pola enkripsi massal dan lindungi folder penting.</span></div><span class="setting-state"><i></i> Aktif</span><label class="toggle"><input type="checkbox" checked aria-label="Perlindungan ransomware"><span></span></label></div>
+              <div class="settings-row"><div class="protection-icon icon-amber"><svg viewBox="0 0 24 24"><path d="M3 11h18M5 11V7l7-4 7 4v4m-14 0v8h14v-8M9 15h6"/></svg></div><div class="setting-text"><strong>Mode proteksi</strong><span>Atur keseimbangan antara pemantauan dan respons otomatis.</span></div><span class="mode-select-wrap"><select id="protectionMode" aria-label="Pilih mode proteksi"><option value="seimbang">Seimbang</option><option value="pantau">Pantau saja</option><option value="agresif">Agresif</option></select></span></div>
+            </div>
+            <p class="disclaimer"><span>ⓘ</span> Kontrol di atas hanya simulasi visual dan tidak mengubah pengaturan Windows.</p>
+          </section>
+
+          <section class="page" id="page-activity">
+            <div class="page-title-block"><div class="eyebrow"><span class="eyebrow-line"></span> RIWAYAT PERANGKAT</div><h1>Aktivitas<span class="heading-dot">.</span></h1><p class="page-subtitle">Pantau riwayat pemeriksaan dan peristiwa keamanan.</p></div>
+            <div class="activity-summary"><article class="card summary-stat"><span class="summary-icon icon-green">✓</span><div><strong>12</strong><span>Pemeriksaan minggu ini</span></div></article><article class="card summary-stat"><span class="summary-icon icon-blue">◉</span><div><strong>0</strong><span>Ancaman ditemukan</span></div></article><article class="card summary-stat"><span class="summary-icon icon-purple">↗</span><div><strong>100%</strong><span>Sensor beroperasi</span></div></article></div>
+            <div class="section-heading activity-filter-heading"><div><h2>Riwayat aktivitas</h2><p>Peristiwa keamanan terbaru pada perangkat.</p></div><select class="filter-select" id="activityFilter" aria-label="Filter aktivitas"><option value="all">Semua aktivitas</option><option value="scan">Pemindaian</option><option value="protection">Proteksi</option><option value="update">Pembaruan</option></select></div>
+            <div class="card activity-card full-activity">
+              <div class="activity-date">HARI INI <span>29 DES 2026</span></div>
+              <div class="activity-row" data-kind="scan"><div class="activity-icon activity-ok"><svg viewBox="0 0 24 24"><path d="m6 12 4 4 8-8"/></svg></div><div class="activity-main"><strong>Pemindaian cepat selesai</strong><span>Tidak ada ancaman ditemukan · 1.284 file diperiksa</span></div><span class="activity-kind">PEMINDAIAN</span><time>09.42</time><span class="row-arrow">›</span></div>
+              <div class="activity-row" data-kind="protection"><div class="activity-icon activity-blue"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5.5c0 4.8-3.3 8.4-8 9.9-4.7-1.5-8-5.1-8-9.9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="activity-main"><strong>Proteksi real-time diperbarui</strong><span>Semua sensor berfungsi normal</span></div><span class="activity-kind">PROTEKSI</span><time>08.15</time><span class="row-arrow">›</span></div>
+              <div class="activity-date">KEMARIN <span>28 DES 2026</span></div>
+              <div class="activity-row" data-kind="update"><div class="activity-icon activity-amber"><svg viewBox="0 0 24 24"><path d="M12 3 21 19H3L12 3Z"/><path d="M12 9v4m0 3h.01"/></svg></div><div class="activity-main"><strong>Pembaruan keamanan tersedia</strong><span>Definisi ancaman diperbarui otomatis</span></div><span class="activity-kind">PEMBARUAN</span><time>16.30</time><span class="row-arrow">›</span></div>
+              <div class="activity-row" data-kind="scan"><div class="activity-icon activity-ok"><svg viewBox="0 0 24 24"><path d="m6 12 4 4 8-8"/></svg></div><div class="activity-main"><strong>Pemindaian mendalam selesai</strong><span>Tidak ada ancaman ditemukan · 18.642 file diperiksa</span></div><span class="activity-kind">PEMINDAIAN</span><time>11.05</time><span class="row-arrow">›</span></div>
+            </div>
+            <p class="disclaimer"><span>ⓘ</span> Riwayat yang ditampilkan adalah data demonstrasi, bukan log perangkat nyata.</p>
+          </section>
+
+          <section class="page" id="page-settings">
+            <div class="page-title-block"><div class="eyebrow"><span class="eyebrow-line"></span> PREFERENSI</div><h1>Pengaturan<span class="heading-dot">.</span></h1><p class="page-subtitle">Sesuaikan pengalaman dan preferensi keamanan Anda.</p></div>
+            <div class="settings-page-grid">
+              <div class="card settings-panel"><span class="section-label">UMUM</span><h2>Preferensi aplikasi</h2><div class="settings-row simple-row"><div class="setting-text"><strong>Notifikasi keamanan</strong><span>Terima pemberitahuan tentang aktivitas penting.</span></div><label class="toggle"><input type="checkbox" checked aria-label="Notifikasi keamanan"><span></span></label></div><div class="settings-row simple-row"><div class="setting-text"><strong>Jalankan saat masuk</strong><span>Mulai pemantauan saat Anda masuk ke Windows.</span></div><label class="toggle"><input type="checkbox" checked aria-label="Jalankan saat masuk"><span></span></label></div></div>
+              <div class="card settings-panel"><span class="section-label">PRIVASI &amp; AI</span><h2>Analisis cerdas</h2><p class="settings-description">Agen AI opsional dapat membantu menjelaskan temuan. Data tertentu dikirim ke layanan cloud bila fitur ini dinyalakan.</p><div class="settings-row simple-row"><div class="setting-text"><strong>Analisis AI</strong><span>Nonaktif secara bawaan.</span></div><label class="toggle"><input type="checkbox" aria-label="Analisis AI"></label></div><div class="privacy-note"><span>ⓘ</span> Tinjau kebijakan privasi instansi sebelum mengaktifkan analisis AI.</div></div>
+              <div class="card settings-panel about-panel"><span class="section-label">TENTANG</span><h2>Pelindung Laptop</h2><div class="about-meta"><span>Versi aplikasi</span><strong>0.1.0 · Pratinjau</strong></div><div class="about-meta"><span>Sistem operasi</span><strong>Windows 10 / 11</strong></div><div class="about-meta"><span>Mode saat ini</span><strong id="currentModeText">Seimbang</strong></div></div>
+            </div>
+            <p class="disclaimer"><span>ⓘ</span> Pengaturan pada halaman ini adalah contoh UI dan tidak tersimpan atau diterapkan ke perangkat.</p>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">✓</span><span id="toastMessage">Pemindaian dimulai</span></div>
+    <div class="scan-overlay" id="scanOverlay" aria-hidden="true">
+      <div class="scan-modal" role="dialog" aria-modal="true" aria-labelledby="scanModalTitle">
+        <button class="modal-close" id="closeScan" aria-label="Tutup">×</button>
+        <div class="scan-spinner"><svg viewBox="0 0 48 48"><path d="M24 5 39 11v10c0 9-6 16-15 20C15 37 9 30 9 21V11l15-6Z"/><path d="m17 23 5 5 10-11"/></svg></div>
+        <span class="section-label">PEMINDAIAN DEMO</span>
+        <h2 id="scanModalTitle">Memeriksa keamanan...</h2>
+        <p id="scanStatus">Menyiapkan pemindaian demonstrasi</p>
+        <div class="scan-progress"><span id="scanProgress"></span></div>
+        <div class="scan-progress-meta"><span id="scanProgressText">0% selesai</span><span id="scanFiles">Menunggu...</span></div>
+        <button class="button button-secondary cancel-scan" id="cancelScan">Batalkan</button>
+        <p class="modal-disclaimer">Simulasi antarmuka saja — tidak memindai file atau perangkat Anda.</p>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
